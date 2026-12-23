@@ -42,6 +42,8 @@ dependencies {
 	// JUnit 5 for testing
 	testImplementation 'org.junit.jupiter:junit-jupiter-api:5.10.0'
 	testRuntimeOnly 'org.junit.jupiter:junit-jupiter-engine:5.10.0'
+	// Gradle 9 no longer adds the launcher by itself
+	testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.10.0'
 }
 
 processResources {
